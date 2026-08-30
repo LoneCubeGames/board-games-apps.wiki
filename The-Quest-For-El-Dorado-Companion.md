@@ -1,8 +1,8 @@
 # The Quest For El Dorado Companion
 
-<img width="1280" height="720" alt="App_Preview" src="https://github.com/user-attachments/assets/3ae9fbdf-c7bb-45e0-9b05-8f41c2115f7c" />
-
 ## Описание
+
+<img width="1280" height="720" alt="App_Preview" src="https://github.com/user-attachments/assets/3ae9fbdf-c7bb-45e0-9b05-8f41c2115f7c" />
 
 **The Quest For El Dorado Companion** — это *неофициальное* вспомогательное приложение для настольной игры *The Quest for El Dorado*. Оно предназначено для создания, редактирования и хранения игровых карт, а также позволяет быстро создавать новые карты с помощью встроенного генератора.
 
